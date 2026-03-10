@@ -12,35 +12,39 @@
 <h1 class="text-3xl font-bold">MRTECHOUSE</h1>
 <p class="text-sm">Tecnología • Bazar • Regalería • Juguetería • Útiles escolares</p>
 <p class="text-yellow-400 font-semibold mt-2">PRECIOS MAYORISTAS</p>
+
+<button onclick="activarEdicion()" class="mt-4 bg-yellow-400 text-black px-4 py-2 rounded-xl font-semibold">
+Editar productos
+</button>
 </header>
 
 <section class="max-w-6xl mx-auto p-6">
 <h2 class="text-2xl font-bold mb-4">Productos</h2>
 
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="productos">
 
-<div class="bg-white rounded-2xl shadow p-4">
+<div class="bg-white rounded-2xl shadow p-4 producto">
 <img src="https://via.placeholder.com/300" class="rounded-xl mb-3">
-<h3 class="font-bold">Auriculares Bluetooth</h3>
+<h3 class="font-bold nombre">Auriculares Bluetooth</h3>
 <p class="text-gray-600">Excelente sonido y batería larga.</p>
-<p class="font-bold mt-2">$12.000</p>
-<a href="https://wa.me/542364709296?text=Hola%20quiero%20comprar%20los%20auriculares" class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
+<p class="font-bold mt-2 precio">$12000</p>
+<a class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
 </div>
 
-<div class="bg-white rounded-2xl shadow p-4">
+<div class="bg-white rounded-2xl shadow p-4 producto">
 <img src="https://via.placeholder.com/300" class="rounded-xl mb-3">
-<h3 class="font-bold">Cargador USB</h3>
+<h3 class="font-bold nombre">Cargador USB</h3>
 <p class="text-gray-600">Carga rápida y segura.</p>
-<p class="font-bold mt-2">$8.000</p>
-<a href="https://wa.me/542364709296?text=Hola%20quiero%20comprar%20el%20cargador" class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
+<p class="font-bold mt-2 precio">$8000</p>
+<a class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
 </div>
 
-<div class="bg-white rounded-2xl shadow p-4">
+<div class="bg-white rounded-2xl shadow p-4 producto">
 <img src="https://via.placeholder.com/300" class="rounded-xl mb-3">
-<h3 class="font-bold">Luz LED Decorativa</h3>
+<h3 class="font-bold nombre">Luz LED Decorativa</h3>
 <p class="text-gray-600">Ideal para habitación o gaming.</p>
-<p class="font-bold mt-2">$15.000</p>
-<a href="https://wa.me/542364709296?text=Hola%20quiero%20comprar%20la%20luz%20LED" class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
+<p class="font-bold mt-2 precio">$15000</p>
+<a class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
 </div>
 
 </div>
@@ -60,6 +64,44 @@
 <footer class="bg-black text-white text-center p-4 mt-6">
 <p>© 2026 MrTechouse</p>
 </footer>
+
+<script>
+function activarEdicion(){
+
+const productos = document.querySelectorAll('.producto');
+
+productos.forEach((producto, index) => {
+
+let nombre = producto.querySelector('.nombre');
+let precio = producto.querySelector('.precio');
+
+let nuevoNombre = prompt("Nuevo nombre del producto:", nombre.innerText);
+if(nuevoNombre){
+nombre.innerText = nuevoNombre;
+localStorage.setItem('nombre'+index, nuevoNombre);
+}
+
+let nuevoPrecio = prompt("Nuevo precio:", precio.innerText);
+if(nuevoPrecio){
+precio.innerText = nuevoPrecio;
+localStorage.setItem('precio'+index, nuevoPrecio);
+}
+
+});
+}
+
+window.onload = function(){
+const productos = document.querySelectorAll('.producto');
+
+productos.forEach((producto, index) => {
+let nombre = localStorage.getItem('nombre'+index);
+let precio = localStorage.getItem('precio'+index);
+
+if(nombre) producto.querySelector('.nombre').innerText = nombre;
+if(precio) producto.querySelector('.precio').innerText = precio;
+});
+}
+</script>
 
 </body>
 </html>
