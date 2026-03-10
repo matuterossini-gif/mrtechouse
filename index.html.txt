@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MrTechouse</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+<header class="bg-black text-white p-6 text-center">
+<h1 class="text-3xl font-bold">MRTECHOUSE</h1>
+<p class="text-sm">Tecnología • Bazar • Regalería • Juguetería • Útiles escolares</p>
+<p class="text-yellow-400 font-semibold mt-2">PRECIOS MAYORISTAS</p>
+</header>
+
+<section class="max-w-6xl mx-auto p-6">
+<h2 class="text-2xl font-bold mb-4">Productos</h2>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+<div class="bg-white rounded-2xl shadow p-4">
+<img src="https://via.placeholder.com/300" class="rounded-xl mb-3">
+<h3 class="font-bold">Auriculares Bluetooth</h3>
+<p class="text-gray-600">Excelente sonido y batería larga.</p>
+<p class="font-bold mt-2">$12.000</p>
+<a href="https://wa.me/542364709296?text=Hola%20quiero%20comprar%20los%20auriculares" class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
+</div>
+
+<div class="bg-white rounded-2xl shadow p-4">
+<img src="https://via.placeholder.com/300" class="rounded-xl mb-3">
+<h3 class="font-bold">Cargador USB</h3>
+<p class="text-gray-600">Carga rápida y segura.</p>
+<p class="font-bold mt-2">$8.000</p>
+<a href="https://wa.me/542364709296?text=Hola%20quiero%20comprar%20el%20cargador" class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
+</div>
+
+<div class="bg-white rounded-2xl shadow p-4">
+<img src="https://via.placeholder.com/300" class="rounded-xl mb-3">
+<h3 class="font-bold">Luz LED Decorativa</h3>
+<p class="text-gray-600">Ideal para habitación o gaming.</p>
+<p class="font-bold mt-2">$15.000</p>
+<a href="https://wa.me/542364709296?text=Hola%20quiero%20comprar%20la%20luz%20LED" class="block mt-3 bg-green-500 text-white text-center py-2 rounded-xl">Comprar por WhatsApp</a>
+</div>
+
+</div>
+</section>
+
+<section class="bg-white p-6 text-center">
+<h2 class="text-xl font-bold">Métodos de Pago</h2>
+<p>Efectivo • Transferencia • MercadoPago</p>
+
+<h2 class="text-xl font-bold mt-6">Envíos</h2>
+<p>Envíos a todo el país o retiro en el local</p>
+
+<p class="mt-4 font-semibold">📍 Córdoba 911B</p>
+<p>📱 2364-709296</p>
+</section>
+
+<footer class="bg-black text-white text-center p-4 mt-6">
+<p>© 2026 MrTechouse</p>
+</footer>
+
+</body>
+</html>
